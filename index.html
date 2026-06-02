@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Максим Вилл — Разработчик</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Onest:wght@300;400;500&family=JetBrains+Mono:wght@300;400&display=swap"
+			rel="stylesheet"
+		/>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+		<link rel="stylesheet" href="css/style.css" />
+	</head>
+	<body>
+		<!-- Page transition overlay -->
+		<div class="page-overlay" id="overlay">
+			<div class="overlay-text">МВ</div>
+		</div>
+
+		<!-- Custom cursor -->
+		<div class="cursor" id="cursor">
+			<div class="cursor-inner">
+				<span class="cursor-label" id="cursorLabel"></span>
+			</div>
+		</div>
+
+		<!-- Scroll indicator -->
+		<div class="scroll-indicator">
+			<div class="si-line">
+				<div class="si-progress" id="scrollProgress"></div>
+			</div>
+			<span class="si-num mono" id="scrollNum">00</span>
+		</div>
+
+		<!-- NAV -->
+		<nav class="nav">
+			<a href="#" class="nav-logo">
+				<span class="logo-m">М</span><span class="logo-a">В</span>
+			</a>
+			<div class="nav-center mono">
+				<span class="nav-status">
+					<span class="pulse"></span>Открыт к проектам
+				</span>
+			</div>
+			<button class="nav-menu-btn" id="menuBtn" aria-label="menu">
+				<span></span><span></span>
+			</button>
+		</nav>
+
+		<!-- Full-screen menu -->
+		<div class="fullmenu" id="fullmenu">
+			<div class="fm-links">
+				<a href="#about" class="fm-link" data-num="01">Обо мне</a>
+				<a href="#skills" class="fm-link" data-num="02">Навыки</a>
+				<a href="#projects" class="fm-link" data-num="03">Проекты</a>
+				<a href="#contact" class="fm-link" data-num="04">Контакт</a>
+			</div>
+			<div class="fm-meta mono">
+				<span>КемГУ · Институт цифры</span>
+				<span>Кемерово, Россия</span>
+			</div>
+		</div>
+
+		<!-- HERO -->
+		<section class="hero" id="hero">
+			<div class="hero-label mono reveal">
+				<span class="hl-line"></span>
+				Разработчик · Автоматизатор · Self-hoster
+			</div>
+
+			<h1 class="hero-title">
+				<div class="ht-line"><div class="ht-inner reveal">Максим</div></div>
+				<div class="ht-line ht-line--right">
+					<div class="ht-inner reveal">Вилл</div>
+				</div>
+			</h1>
+
+			<div class="hero-bottom">
+				<div class="hero-scroll-hint mono reveal">
+					<span>скролл</span>
+					<svg width="14" height="28" viewBox="0 0 14 28">
+						<rect
+							x="1"
+							y="1"
+							width="12"
+							height="20"
+							rx="6"
+							stroke="currentColor"
+							stroke-width="1.2"
+							fill="none"
+						/>
+						<circle
+							class="scroll-wheel"
+							cx="7"
+							cy="7"
+							r="2"
+							fill="currentColor"
+						/>
+					</svg>
+				</div>
+				<a href="#projects" class="hero-cta magnetic reveal">
+					<span>Смотреть работы</span>
+					<div class="cta-arrow">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="1.5"
+						>
+							<path d="M7 17L17 7M17 7H7M17 7v10" />
+						</svg>
+					</div>
+				</a>
+				<div class="hero-index mono reveal">2026 ©</div>
+			</div>
+		</section>
+
+		<!-- MARQUEE -->
+		<div class="marquee-wrap">
+			<div class="marquee-track">
+				<span>Python</span><span class="dot-sep">·</span> <span>C++</span
+				><span class="dot-sep">·</span> <span>JavaScript</span
+				><span class="dot-sep">·</span> <span>Docker</span
+				><span class="dot-sep">·</span> <span>Oracle SQL</span
+				><span class="dot-sep">·</span> <span>FastAPI</span
+				><span class="dot-sep">·</span> <span>n8n</span
+				><span class="dot-sep">·</span> <span>Linux</span
+				><span class="dot-sep">·</span> <span>Godot</span
+				><span class="dot-sep">·</span> <span>Nginx</span
+				><span class="dot-sep">·</span> <span>MongoDB</span
+				><span class="dot-sep">·</span> <span>Spring Boot</span
+				><span class="dot-sep">·</span> <span>Obsidian</span
+				><span class="dot-sep">·</span> <span>Ollama</span
+				><span class="dot-sep">·</span>
+				<!-- duplicate for seamless loop -->
+				<span>Python</span><span class="dot-sep">·</span> <span>C++</span
+				><span class="dot-sep">·</span> <span>JavaScript</span
+				><span class="dot-sep">·</span> <span>Docker</span
+				><span class="dot-sep">·</span> <span>Oracle SQL</span
+				><span class="dot-sep">·</span> <span>FastAPI</span
+				><span class="dot-sep">·</span> <span>n8n</span
+				><span class="dot-sep">·</span> <span>Linux</span
+				><span class="dot-sep">·</span> <span>Godot</span
+				><span class="dot-sep">·</span> <span>Nginx</span
+				><span class="dot-sep">·</span> <span>MongoDB</span
+				><span class="dot-sep">·</span> <span>Spring Boot</span
+				><span class="dot-sep">·</span> <span>Obsidian</span
+				><span class="dot-sep">·</span> <span>Ollama</span
+				><span class="dot-sep">·</span>
+			</div>
+		</div>
+
+		<!-- ABOUT -->
+		<section class="about" id="about">
+			<div class="about-top">
+				<div class="section-label mono reveal">[ 01 ] Обо мне</div>
+			</div>
+
+			<div class="about-grid">
+				<div class="about-left">
+					<h2 class="about-heading">
+						<span class="reveal-line"><em>Строю</em> вещи,</span>
+						<span class="reveal-line">которые работают</span>
+						<span class="reveal-line">без посредников.</span>
+					</h2>
+				</div>
+				<div class="about-right">
+					<p class="about-text reveal">
+						Студент КемГУ (Институт цифры). Специализируюсь на бэкенде,
+						инфраструктуре и автоматизации. Предпочитаю self-hosting и полный
+						контроль над стеком.
+					</p>
+					<p class="about-text reveal">
+						Веду Telegram-канал <strong>«Код капотом»</strong> — о разработке
+						без воды. Документирую знания в Obsidian, строю связанную базу
+						знаний по Python, GDScript и математике.
+					</p>
+
+					<div class="about-stats">
+						<div class="a-stat reveal">
+							<div class="a-stat-num" data-count="12">0</div>
+							<div class="a-stat-label mono">проектов</div>
+						</div>
+						<div class="a-stat reveal">
+							<div class="a-stat-num" data-count="5">0</div>
+							<div class="a-stat-label mono">лет опыта</div>
+						</div>
+						<div class="a-stat reveal">
+							<div class="a-stat-num" data-count="3">0</div>
+							<div class="a-stat-label mono">языка</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- PROJECTS — horizontal scroll -->
+		<section class="projects" id="projects">
+			<div class="proj-header">
+				<div class="section-label mono reveal">[ 02 ] Проекты</div>
+				<div class="proj-hint mono reveal">← перетащите →</div>
+			</div>
+
+			<div class="proj-track-wrap">
+				<div class="proj-track" id="projTrack">
+					<article class="proj-card" data-index="01">
+						<div
+							class="pc-image"
+							style="
+								background: linear-gradient(135deg, #1a0533 0%, #3d1070 100%);
+							"
+						>
+							<div class="pc-img-inner">
+								<div class="pc-glyph">⚙</div>
+							</div>
+						</div>
+						<div class="pc-body">
+							<div class="pc-num mono">01</div>
+							<h3 class="pc-title">AI Автоматизация</h3>
+							<p class="pc-desc">
+								n8n + Ollama + Gmail + Telegram. Self-hosted LLM-пайплайны без
+								внешних API.
+							</p>
+							<div class="pc-tags mono">
+								<span>Python</span><span>n8n</span><span>Ollama</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="proj-card" data-index="02">
+						<div
+							class="pc-image"
+							style="
+								background: linear-gradient(135deg, #001a33 0%, #004080 100%);
+							"
+						>
+							<div class="pc-img-inner">
+								<div class="pc-glyph">🗄</div>
+							</div>
+						</div>
+						<div class="pc-body">
+							<div class="pc-num mono">02</div>
+							<h3 class="pc-title">Аптека — БД</h3>
+							<p class="pc-desc">
+								Система управления аптекой. CTEs, оконные функции, хранимые
+								процедуры на Oracle SQL.
+							</p>
+							<div class="pc-tags mono">
+								<span>Oracle SQL</span><span>PL/SQL</span><span>Java</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="proj-card" data-index="03">
+						<div
+							class="pc-image"
+							style="
+								background: linear-gradient(135deg, #0a1a00 0%, #1a4000 100%);
+							"
+						>
+							<div class="pc-img-inner">
+								<div class="pc-glyph">⚡</div>
+							</div>
+						</div>
+						<div class="pc-body">
+							<div class="pc-num mono">03</div>
+							<h3 class="pc-title">WebSocket стеки</h3>
+							<p class="pc-desc">
+								Сравнение 5 технологий: Python WS, ws, Socket.IO, Spring Boot
+								STOMP, FastAPI.
+							</p>
+							<div class="pc-tags mono">
+								<span>FastAPI</span><span>Socket.IO</span><span>Spring</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="proj-card" data-index="04">
+						<div
+							class="pc-image"
+							style="
+								background: linear-gradient(135deg, #1a1a00 0%, #404000 100%);
+							"
+						>
+							<div class="pc-img-inner">
+								<div class="pc-glyph">🎮</div>
+							</div>
+						</div>
+						<div class="pc-body">
+							<div class="pc-num mono">04</div>
+							<h3 class="pc-title">RPG на Godot</h3>
+							<p class="pc-desc">
+								RPG с нуля: персонажи, инвентарь, квесты. 12 документированных
+								GDScript-модулей.
+							</p>
+							<div class="pc-tags mono">
+								<span>GDScript</span><span>Godot</span><span>Game Design</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="proj-card" data-index="05">
+						<div
+							class="pc-image"
+							style="
+								background: linear-gradient(135deg, #1a0000 0%, #400010 100%);
+							"
+						>
+							<div class="pc-img-inner">
+								<div class="pc-glyph">🖥</div>
+							</div>
+						</div>
+						<div class="pc-body">
+							<div class="pc-num mono">05</div>
+							<h3 class="pc-title">Self-hosted Сервер</h3>
+							<p class="pc-desc">
+								Ubuntu + Docker + Nginx reverse proxy + DuckDNS + Let's Encrypt.
+								Полный self-hosting.
+							</p>
+							<div class="pc-tags mono">
+								<span>Ubuntu</span><span>Docker</span><span>Nginx</span>
+							</div>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- SKILLS TABLE -->
+		<section class="skills" id="skills">
+			<div class="section-label mono reveal">[ 03 ] Навыки</div>
+
+			<div class="skills-table">
+				<div class="st-row reveal" style="--i: 0">
+					<div class="st-cat mono">Языки</div>
+					<div class="st-items">
+						<span>Python</span><span>C++</span><span>JavaScript</span
+						><span>Java</span><span>HTML/CSS</span><span>SQL</span>
+					</div>
+					<div class="st-bar">
+						<div class="st-fill" style="--pct: 90%"></div>
+					</div>
+				</div>
+				<div class="st-row reveal" style="--i: 1">
+					<div class="st-cat mono">Базы данных</div>
+					<div class="st-items">
+						<span>Oracle SQL</span><span>MongoDB</span><span>Redis</span
+						><span>Hadoop</span>
+					</div>
+					<div class="st-bar">
+						<div class="st-fill" style="--pct: 80%"></div>
+					</div>
+				</div>
+				<div class="st-row reveal" style="--i: 2">
+					<div class="st-cat mono">Инфраструктура</div>
+					<div class="st-items">
+						<span>Docker</span><span>Linux</span><span>Nginx</span
+						><span>Let's Encrypt</span><span>DuckDNS</span>
+					</div>
+					<div class="st-bar">
+						<div class="st-fill" style="--pct: 75%"></div>
+					</div>
+				</div>
+				<div class="st-row reveal" style="--i: 3">
+					<div class="st-cat mono">Фреймворки</div>
+					<div class="st-items">
+						<span>FastAPI</span><span>Spring Boot</span><span>Socket.IO</span
+						><span>JavaFX</span>
+					</div>
+					<div class="st-bar">
+						<div class="st-fill" style="--pct: 70%"></div>
+					</div>
+				</div>
+				<div class="st-row reveal" style="--i: 4">
+					<div class="st-cat mono">Автоматизация</div>
+					<div class="st-items">
+						<span>n8n</span><span>Ollama</span><span>Obsidian</span
+						><span>Telegram Bot API</span>
+					</div>
+					<div class="st-bar">
+						<div class="st-fill" style="--pct: 85%"></div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CONTACT -->
+		<section class="contact" id="contact">
+			<div class="section-label mono reveal">[ 04 ] Контакт</div>
+
+			<div class="contact-main">
+				<a href="mailto:you@email.com" class="contact-email magnetic reveal">
+					<span class="ce-text">Написать мне</span>
+					<div class="ce-circle">
+						<svg
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="1.5"
+						>
+							<path d="M7 17L17 7M17 7H7M17 7v10" />
+						</svg>
+					</div>
+				</a>
+			</div>
+
+			<div class="contact-links reveal">
+				<a href="https://t.me/yourhandle" class="cl-link">
+					<span class="mono">Telegram</span>
+					<span class="cl-arrow">↗</span>
+				</a>
+				<a href="https://github.com/yourgithub" class="cl-link">
+					<span class="mono">GitHub</span>
+					<span class="cl-arrow">↗</span>
+				</a>
+				<a href="#" class="cl-link">
+					<span class="mono">Код капотом</span>
+					<span class="cl-arrow">↗</span>
+				</a>
+			</div>
+
+			<div class="contact-bottom">
+				<div class="mono small">© 2026 Максим Вилл</div>
+				<div class="mono small">КемГУ · Институт цифры</div>
+			</div>
+		</section>
+
+		<script src="js/main.js"></script>
+	</body>
+</html>
